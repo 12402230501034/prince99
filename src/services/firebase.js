@@ -36,13 +36,13 @@ import { getAnalytics, logEvent } from 'firebase/analytics';
  * this is intentional to surface configuration errors immediately.
  */
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
-  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
+  apiKey: 'AIzaSyA5o_jtqqNyL3refDrPn2ZcNT3r1vREsT4',
+  authDomain: 'votepath-ai-38a5e.firebaseapp.com',
+  projectId: 'votepath-ai-38a5e',
+  storageBucket: 'votepath-ai-38a5e.firebasestorage.app',
+  messagingSenderId: '14665866965',
+  appId: '1:14665866965:web:4f9f47c2d06dbd10334c5c',
+  measurementId: 'G-XXXXXX',
 };
 
 /** Initialize Firebase app */
